@@ -53,6 +53,6 @@ Welcome to my GitHub profile! I'm a passionate **AI & Machine Learning Enthusias
 
 ---
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=your-github-username&show_icons=true&theme=radical)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nirman12&show_icons=true&theme=radical)
 
 *"Code. Build. Innovate. Repeat."* 🌟
